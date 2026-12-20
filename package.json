@@ -1,0 +1,17 @@
+{
+  "name": "payload-form-email-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node repro.mjs"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.97.0",
+    "@payloadcms/plugin-form-builder": "3.97.0",
+    "@payloadcms/richtext-lexical": "3.97.0",
+    "graphql": "^16.8.1",
+    "payload": "3.97.0",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9"
+  }
+}
